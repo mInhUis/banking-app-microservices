@@ -13,9 +13,9 @@ metadata:
 spec:
   project: banking-demo
   source:
-    repoURL: https://github.com/kevinram164/banking-demo.git  # ← Đổi thành repo của bạn
-    targetRevision: main                                      # ← Branch hoặc tag
-    path: phase2-helm-chart/banking-demo
+    repoURL: https://github.com/mInhUis/banking-app-microservices.git
+    targetRevision: main
+    path: banking-demo
     helm:
       releaseName: banking-demo
       valueFiles:
