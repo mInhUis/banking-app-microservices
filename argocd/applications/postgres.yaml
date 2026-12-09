@@ -49,6 +49,8 @@ spec:
     namespace: banking
   syncPolicy:
     automated:
+
+      enabled: false
       prune: false
       selfHeal: false
     syncOptions: []

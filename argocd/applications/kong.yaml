@@ -51,6 +51,7 @@ spec:
     namespace: banking
   syncPolicy:
     automated:
+      enabled: false
       prune: false
       selfHeal: true   # Auto sync khi Kong config thay đổi — không ảnh hưởng postgres/redis
     syncOptions:

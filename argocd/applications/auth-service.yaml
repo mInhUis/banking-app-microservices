@@ -53,6 +53,7 @@ spec:
     namespace: banking
   syncPolicy:
     automated:
+      enabled: false
       prune: false
       selfHeal: true   # Auto sync khi image/values thay đổi — không ảnh hưởng services khác
     syncOptions:
