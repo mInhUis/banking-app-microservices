@@ -22,7 +22,7 @@ spec:
       valueFiles:
         - charts/common/values.yaml
         - charts/api-producer/values.yaml
-        - values-phase8.yaml
+      #  - values-phase8.yaml
       parameters:
         - name: namespace.enabled
           value: "false"
